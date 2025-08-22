@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amin Weather Pro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="container">
+      <div class="brand">🌤 Amin Weather</div>
+      <div class="controls">
+        <input id="cityInput" type="text" placeholder="نام شهر را وارد کنید" />
+        <button id="geoBtn" title="Use my location">📍</button>
+        <button id="searchBtn">جستجو</button>
+        <button id="clearHistoryBtn" title="پاک کردن تاریخچه">🗑️</button>
+        <button id="themeToggle" title="Dark / Light">🌙</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="chips" class="chips"></div>
+
+      <section id="current" class="card hidden">
+        <div class="current-top">
+          <div>
+            <h2 id="cityName">—</h2>
+            <p id="date">—</p>
+          </div>
+          <div class="temp-wrap">
+            <img id="icon" alt="" />
+            <div class="temps">
+              <div id="temp" class="temp">—°</div>
+              <div id="feels" class="feels">Feels like —°</div>
+            </div>
+          </div>
+        </div>
+        <div class="current-grid">
+          <div><span>وضعیت:</span><strong id="desc">—</strong></div>
+          <div><span>رطوبت:</span><strong id="humidity">—%</strong></div>
+          <div><span>باد:</span><strong id="wind">— km/h</strong></div>
+          <div><span>فشار:</span><strong id="pressure">— hPa</strong></div>
+        </div>
+      </section>
+
+      <section id="forecast" class="card hidden">
+        <h3>پیش‌بینی ۵ روز آینده</h3>
+        <div id="forecastGrid" class="forecast-grid"></div>
+      </section>
+
+      <div id="loader" class="loader hidden">
+        <div class="spinner"></div>
+        <p>در حال دریافت اطلاعات...</p>
+      </div>
+
+      <div id="error" class="error hidden"></div>
+    </main>
+
+    <footer class="container footer">
+      <p>ساخته شده با ❤️ توسط <strong>Amin Esfandiari</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
